@@ -1,6 +1,6 @@
 Welcome to the documentation-template wiki!
 
-# Gotychas
+# ☢️ Gotychas
 
 ## Liquid
 
