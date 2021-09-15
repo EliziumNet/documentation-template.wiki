@@ -1,10 +1,16 @@
 Welcome to the documentation-template wiki!
 
-# ☢️ Gotychas
+## Info
 
-## Liquid
+### Remote theme
 
-### HTML Comments
+To use a remote theme in jekyll set the "remote_theme" property in the config.yaml to refer to the theme url.
+
+## ☢️ Gotychas
+
+### Liquid
+
+#### HTML Comments
 
 Do not work in .md files
 
